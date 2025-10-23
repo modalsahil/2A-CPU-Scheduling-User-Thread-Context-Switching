@@ -1,0 +1,32 @@
+scheduler: initialized
+func1: Bothell 0
+func1: Bothell 1
+func1: Bothell 2
+func1: Bothell 3
+func1: Bothell 4
+func2: Seattle 0
+func2: Seattle 1
+func2: Seattle 2
+func2: Seattle 3
+func2: Seattle 4
+func3: Tacoma 0
+func3: Tacoma 1
+func3: Tacoma 2
+func3: Tacoma 3
+func3: Tacoma 4
+func1: Bothell 5
+func1: Bothell 6
+func1: Bothell 7
+func1: Bothell 8
+func1: Bothell 9
+func2: Seattle 5
+func2: Seattle 6
+func2: Seattle 7
+func2: Seattle 8
+func2: Seattle 9
+func3: Tacoma 5
+func3: Tacoma 6
+func3: Tacoma 7
+func3: Tacoma 8
+func3: Tacoma 9
+scheduler: no more threads to schedule
